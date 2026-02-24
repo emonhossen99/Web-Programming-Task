@@ -1,0 +1,13 @@
+@media (max-width: 520px) {
+    .form-body {
+        padding: 28px 24px 32px;
+    }
+
+    .header {
+        padding: 32px 24px 24px;
+    }
+
+    .row.cols-2 {
+        grid-template-columns: 1fr;
+    }
+}
